@@ -12,7 +12,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/patel-yogi-0a2526346)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/patelyogi2635-gif)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patelyogi2635@gmail.com)
+[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patelyogi2635@gmail.com.com)
 
 </div>
 
@@ -137,7 +137,6 @@ NLP-based spam classifier with ensemble methods, advanced feature engineering & 
 </div>
 
 ---
-
 ## 📈 Contribution Activity
 
 <div align="center">
@@ -157,3 +156,4 @@ NLP-based spam classifier with ensemble methods, advanced feature engineering & 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
 
 </div>
+

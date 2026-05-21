@@ -23,7 +23,7 @@
 ```python
 class YogiPatel:
     role       = "AI/ML Engineer (Fresher)"
-    education  = "B.E. Computer Engineering — CVM University (MBIT)"
+    education  = "B.Tech Computer Engineering — CVM University (MBIT)"
     focus      = ["LangGraph Agents", "RAG Pipelines", "MLOps", "LLMs"]
     building   = "Multi-phase AI Agent System (Phase 3 — Web Builder + Orchestrator)"
     open_to    = ["Junior LLM Engineer", "Generative AI Engineer", "ML Engineer"]
